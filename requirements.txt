@@ -1,0 +1,11 @@
+# Tested with Python 3.13 and the newest versions available in December 2026.
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.9
+seaborn>=0.13
+openpyxl>=3.1
+jupyterlab>=4.2
+nbconvert>=7.16
+pytest>=8.0
